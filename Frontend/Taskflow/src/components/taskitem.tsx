@@ -13,10 +13,10 @@ const TaskItem: React.FC<TaskItemProps> = ({ task, onStatusChange, onDelete }) =
 
   const getPriorityColor = () => {
     switch (task.priority) {
-      case "HIGH": return "#e74c3c"; // red
-      case "MEDIUM": return "#f39c12"; // orange
-      case "LOW": return "#2ecc71"; // green
-      default: return "#bdc3c7"; // grey
+      case "HIGH": return "#e74c3c"; 
+      case "MEDIUM": return "#f39c12";
+      case "LOW": return "#2ecc71"; 
+      default: return "#bdc3c7"; 
     }
   }
 
